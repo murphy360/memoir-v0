@@ -59,7 +59,7 @@ jobs:
           no-inline-config: true   # an eslint-disable comment hides nothing and is a problem
           # The frontend pins no ruff: name the backend's pin (backend/requirements-dev.txt), so that every ruff
           # version the project names is the same one (check-ruff-version). Move it with that pin.
-          ruff-version: "0.17.5"
+          ruff-version: "0.17.6"
   test-api:
     uses: murphy360/standards/.github/workflows/test-docker.yml@v2
     with:
